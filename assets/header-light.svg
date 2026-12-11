@@ -1,0 +1,77 @@
+<svg viewBox="0 0 900 200" width="900" height="200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="João Pedro Mota — ISP Network Architect · Rust &amp; AI Systems Engineer">
+  <defs>
+    <linearGradient id="bg-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc" />
+      <stop offset="65%" stop-color="#f8fbff" />
+      <stop offset="100%" stop-color="#ffffff" />
+    </linearGradient>
+    <radialGradient id="glow-light" cx="82%" cy="45%" r="45%">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="accent-bar-light" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0284c7" />
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0.25" />
+    </linearGradient>
+    <pattern id="dots-light" x="0" y="0" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#0284c7" fill-opacity="0.14" />
+    </pattern>
+  </defs>
+
+  <!-- Base container -->
+  <rect x="0.5" y="0.5" width="899" height="199" rx="14" fill="url(#bg-light)" stroke="#d0d7de" stroke-width="1" />
+  <rect x="1" y="1" width="898" height="198" rx="13.5" fill="url(#glow-light)" />
+
+  <!-- Subtle dot grid on the right -->
+  <rect x="540" y="16" width="340" height="168" rx="10" fill="url(#dots-light)" opacity="0.65" />
+
+  <!-- Minimalist network topology motif -->
+  <g stroke="#0284c7" stroke-linecap="round" fill="none">
+    <!-- Primary backbone links -->
+    <path d="M 610 148 L 675 96 L 748 118 L 825 56" stroke-opacity="0.28" stroke-width="1.5" />
+    <path d="M 675 96 L 718 46 L 825 56" stroke-opacity="0.22" stroke-width="1.25" />
+    <path d="M 610 148 L 712 158 L 748 118" stroke-opacity="0.20" stroke-width="1.25" />
+    <path d="M 748 118 L 838 144" stroke-opacity="0.20" stroke-width="1.25" />
+    <path d="M 718 46 L 640 52 L 675 96" stroke-opacity="0.16" stroke-width="1" stroke-dasharray="3 4" />
+    <path d="M 825 56 L 856 98 L 838 144" stroke-opacity="0.16" stroke-width="1" stroke-dasharray="3 4" />
+  </g>
+
+  <!-- Topology nodes -->
+  <g>
+    <circle cx="675" cy="96" r="11" fill="#0284c7" fill-opacity="0.08" stroke="#0284c7" stroke-opacity="0.32" stroke-width="1" />
+    <circle cx="675" cy="96" r="4" fill="#0284c7" fill-opacity="0.85" />
+
+    <circle cx="748" cy="118" r="9" fill="#0284c7" fill-opacity="0.08" stroke="#0284c7" stroke-opacity="0.28" stroke-width="1" />
+    <circle cx="748" cy="118" r="3.5" fill="#0284c7" fill-opacity="0.80" />
+
+    <circle cx="825" cy="56" r="10" fill="#0284c7" fill-opacity="0.08" stroke="#0284c7" stroke-opacity="0.32" stroke-width="1" />
+    <circle cx="825" cy="56" r="4" fill="#0284c7" fill-opacity="0.85" />
+
+    <circle cx="718" cy="46" r="3" fill="#0284c7" fill-opacity="0.60" />
+    <circle cx="640" cy="52" r="2.5" fill="#0284c7" fill-opacity="0.45" />
+    <circle cx="610" cy="148" r="3" fill="#0284c7" fill-opacity="0.55" />
+    <circle cx="712" cy="158" r="2.5" fill="#0284c7" fill-opacity="0.45" />
+    <circle cx="838" cy="144" r="3" fill="#0284c7" fill-opacity="0.55" />
+    <circle cx="856" cy="98" r="2.5" fill="#0284c7" fill-opacity="0.40" />
+  </g>
+
+  <!-- Left vertical accent bar -->
+  <rect x="36" y="40" width="3" height="120" rx="1.5" fill="url(#accent-bar-light)" />
+
+  <!-- Typography -->
+  <text x="56" y="54" fill="#57606a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="11.5" font-weight="600" letter-spacing="2.2">
+    MISTERTELECOM // BRAZIL
+  </text>
+
+  <text x="56" y="96" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="-0.6">
+    João Pedro Mota
+  </text>
+
+  <text x="56" y="128" fill="#0284c7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16.5" font-weight="600">
+    ISP Network Architect · Rust &amp; AI Systems Engineer
+  </text>
+
+  <text x="56" y="156" fill="#57606a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">
+    Core Routing · Carrier Automation · Native AI Agent Systems
+  </text>
+</svg>
